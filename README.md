@@ -2,6 +2,21 @@
 
 [VaoseleNW](https://vaoselenw.net.tr/) · [Plugin kataloğu](https://vaoselenw.net.tr/plugins) · [Destek](https://vaoselenw.net.tr/contact)
 
+## VaoLava 1.0.0 · Lav Yükseliyor
+
+**Minigame · Paper 26.2 · Java 25 · 2–16 oyuncu**
+
+Blok topla, kuleni kur ve lavdan kaç. Son hayatta kalan kazanır. Tek başına antrenman da yapabilirsin.
+
+[Kurulum paketi (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0-Paper-26.2.zip) · [JAR](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0.jar)
+
+1. Sunucuyu durdur. Önceki JAR dosyasını çıkar. VaoLava klasörünü ve arena.uuid dosyasını koru.
+2. Yeni JAR dosyasını plugins klasörüne koyup sunucuyu başlat. İlk kurulumda /vaolav kur yaz.
+3. /vaolav ayar menüsünden haritayı, lav hızını, rastgele eşyaları ve dili seç.
+4. /vaolav katil ile sıraya gir. Tek oyuncuyla antrenman için yönetici olarak /vaolav baslat yaz.
+
+Envanter Paper oyuncu verisine kaydedilir. Dünya başına envanter yöneten eklentilerle önce test sunucusunda dene.
+
 ## VaoKaos 1.0.0
 
 SMP ve Survival sunucularında oyuncular sıradaki etkinliği seçer. Yönetici tüm dünyayı veya iki köşe arasındaki alanı kullanabilir. Süre, ödüller, oylama ve BossBar ayarları `config.yml` içindedir. Ek veritabanı gerekmez.
