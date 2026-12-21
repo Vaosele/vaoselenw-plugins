@@ -4,11 +4,21 @@
 
 ## VaoLava 1.0.0 · Lav Yükseliyor
 
-**Minigame · Paper 26.2 · Java 25 · 2–16 oyuncu**
+**Minigame · 34 Paper sürümü · 2–16 oyuncu**
 
 Blok topla, kuleni kur ve lavdan kaç. Son hayatta kalan kazanır. Tek başına antrenman da yapabilirsin.
 
-[Kurulum paketi (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0-Paper-26.2.zip) · [JAR](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0.jar)
+[Kurulum paketi (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0-Minecraft-Java.zip) · [Paper 26.2 JAR](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaolava-1.0.0/VaoLava-1.0.0.jar)
+
+Sunucuda /version yaz. ZIP içinden yalnızca tam sunucu sürümüne ait JAR dosyasını seç.
+
+| Paper | Java hedefi |
+|---|---|
+| 1.16.5, 1.17.1, 1.18–1.20.4 | 17 |
+| 1.20.5–1.21.11 | 21 |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 25 |
+
+34 hedef derleme ve mantık testlerinden geçti. Sunucu testi Paper 26.2 ile yapıldı. 1.16.5 sürümünde bakır yerine demir kullanılır.
 
 1. Sunucuyu durdur. Önceki JAR dosyasını çıkar. VaoLava klasörünü ve arena.uuid dosyasını koru.
 2. Yeni JAR dosyasını plugins klasörüne koyup sunucuyu başlat. İlk kurulumda /vaolav kur yaz.
