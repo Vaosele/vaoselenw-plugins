@@ -2,6 +2,26 @@
 
 [VaoseleNW](https://vaoselenw.net.tr/) · [Plugin kataloğu](https://vaoselenw.net.tr/plugins) · [Destek](https://vaoselenw.net.tr/contact)
 
+## VaoBomb 1.0.0 · Bombayı Devret
+
+**Minigame · 36 Paper sürümü · 2–16 oyuncu ve tek kişilik bot düellosu**
+
+TNT sende mi? Bir rakibe vurup bombayı devret. Fitil durmaz. Süre dolunca taşıyıcı elenir ve kalanlardan biri yeni bombayı alır. Son kalan kazanır.
+
+[36 sürüm için JAR dosyaları ve kurulum kılavuzu (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaobomb-1.0.0/VaoBomb-1.0.0-Minecraft-Java.zip) · [Sürüm sayfası](https://github.com/Vaosele/vaoselenw-plugins/releases/tag/vaobomb-1.0.0)
+
+| Paper | Java hedefi |
+|---|---|
+| 1.16.5, 1.17.1, 1.18–1.20.4 | 17 |
+| 1.20.5–1.21.11 | 21 |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 | 25 |
+
+1. Sunucuda /version yaz ve tam sürüme uygun tek bir JAR seç. Sunucuyu durdurup yedek al. Eski JAR dosyasını çıkar, plugins/VaoBomb klasörünü ve arena.uuid dosyasını koru.
+2. JAR dosyasını plugins klasörüne koyup sunucuyu aç. Üç harita otomatik hazırlanır. OP olarak /vaobomb ayar ile haritayı, fitili ve dili değiştir.
+3. /vaobomb katil ile sıraya gir. İki kişiyle 15 saniyelik geri sayım başlar. OP olarak boş arenada /vaobomb antrenman ile VaoBot'a karşı oyna.
+
+36 API hedefi derleme ve mantık testlerinden geçti. Paper 26.2 üzerinde sunucu testi yapıldı. Önce kendi test ortamında dene. Bazı bloklar eski sürümlerde farklı görünebilir.
+
 ## VaoLava 1.0.0 · Lav Yükseliyor
 
 **Minigame · 34 Paper sürümü · 2–16 oyuncu**
