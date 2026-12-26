@@ -2,13 +2,13 @@
 
 [VaoseleNW](https://vaoselenw.net.tr/) · [Plugin kataloğu](https://vaoselenw.net.tr/plugins) · [Destek](https://vaoselenw.net.tr/contact)
 
-## VaoBomb 1.0.0 · Bombayı Devret
+## VaoBomb 1.0.1 · Bombayı Devret
 
 **Minigame · 36 Paper sürümü · 2–16 oyuncu ve tek kişilik bot düellosu**
 
 TNT sende mi? Bir rakibe vurup bombayı devret. Fitil durmaz. Süre dolunca taşıyıcı elenir ve kalanlardan biri yeni bombayı alır. Son kalan kazanır.
 
-[36 sürüm için JAR dosyaları ve kurulum kılavuzu (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaobomb-1.0.0/VaoBomb-1.0.0-Minecraft-Java.zip) · [Sürüm sayfası](https://github.com/Vaosele/vaoselenw-plugins/releases/tag/vaobomb-1.0.0)
+[36 sürüm için JAR dosyaları ve kurulum kılavuzu (ZIP)](https://github.com/Vaosele/vaoselenw-plugins/releases/download/vaobomb-1.0.1/VaoBomb-1.0.1-Minecraft-Java.zip) · [Sürüm sayfası](https://github.com/Vaosele/vaoselenw-plugins/releases/tag/vaobomb-1.0.1)
 
 | Paper | Java hedefi |
 |---|---|
@@ -19,6 +19,9 @@ TNT sende mi? Bir rakibe vurup bombayı devret. Fitil durmaz. Süre dolunca taş
 1. Sunucuda /version yaz ve tam sürüme uygun tek bir JAR seç. Sunucuyu durdurup yedek al. Eski JAR dosyasını çıkar, plugins/VaoBomb klasörünü ve arena.uuid dosyasını koru.
 2. JAR dosyasını plugins klasörüne koyup sunucuyu aç. Üç harita otomatik hazırlanır. OP olarak /vaobomb ayar ile haritayı, fitili ve dili değiştir.
 3. /vaobomb katil ile sıraya gir. İki kişiyle 15 saniyelik geri sayım başlar. OP olarak boş arenada /vaobomb antrenman ile VaoBot'a karşı oyna.
+
+4. F ile TNT taşırken 2 saniye hızlan, kaçarken ileri atıl. Bekleme süreleri sırasıyla 7 ve 9 saniyedir. Bomba el değiştirince bekleme sürer.
+5. OP olarak boş arenada `/vaobomb gez` ile harita seç. `/vaobomb gez 1`, `2`, `3` ile harita değiştir. `/vaobomb cik` ile geri dön.
 
 36 API hedefi derleme ve mantık testlerinden geçti. Paper 26.2 üzerinde sunucu testi yapıldı. Önce kendi test ortamında dene. Bazı bloklar eski sürümlerde farklı görünebilir.
 
